@@ -39,12 +39,12 @@ export default function NavBar() {
         {isMenuOpen && (
           <div className="md:hidden bg-white border-t border-gray-100">
             <div className="px-4 py-6 space-y-4">
-              <a href="#" className="block text-gray-700 hover:text-emerald-600">Browse</a>
-              <a href="#" className="block text-gray-700 hover:text-emerald-600">List Property</a>
-              <a href="#" className="block text-gray-700 hover:text-emerald-600">About</a>
-              <a href="#" className="block text-gray-700 hover:text-emerald-600">Contact</a>
+              <a href="/browse" className="block text-gray-700 hover:text-emerald-600">Browse</a>
+              <a href="/listProperty" className="block text-gray-700 hover:text-emerald-600">List Property</a>
+              <a href="/about" className="block text-gray-700 hover:text-emerald-600">About</a>
+              <a href="/contact" className="block text-gray-700 hover:text-emerald-600">Contact</a>
               <button className="w-full bg-emerald-600 text-white px-6 py-2 rounded-lg hover:bg-emerald-700 transition-colors">
-                Sign In
+                <a href="/signIn">Sign In</a>
               </button>
             </div>
           </div>
